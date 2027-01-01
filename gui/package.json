@@ -68,7 +68,7 @@
     },
     "overrides": {
       "zod": "4.6.7",
-      "dompurify": "^3.4.17",
+      "dompurify": "^3.5.3",
       "prosemirror-view": "^1.42.3",
       "prosemirror-model": "^1.25.12",
       "@modelcontextprotocol/sdk": "^1.32.1",
